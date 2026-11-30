@@ -13,7 +13,7 @@ export const GET: APIRoute = async ({ site }) => {
 
   const body = `# Krue
 
-> An advocate in your pocket. Krue is made for complex chronic illness, built by, with, and for people living with it. It helps you get ready for appointments, keeps track of what was said, and creates one connected plan across your care.
+> Your care partner for complex chronic illness. Krue is your guide for navigating complex care, built by, with, and for people living with complex chronic illness. It helps you get ready for appointments, keeps track of what was said, and creates one connected plan across your care.
 
 Krue does not diagnose or give medical advice and is not an emergency service. In a medical emergency, call 911. Krue is in beta; people can join the waitlist on the homepage.
 

@@ -101,7 +101,7 @@ header nav a:hover,footer a:hover,.k-link:hover{background-size:100% 2px;color:#
 .h-eyebrow{margin:0 0 18px;font:700 13px/1 var(--font-display);letter-spacing:.16em;text-transform:uppercase;color:#69727F}
 .h-h1{margin:0;font:800 clamp(44px,7vw,92px)/1 var(--font-display);letter-spacing:-0.045em;color:#14325A;text-wrap:balance;max-width:14ch}
 .h-h1.h-wide{max-width:none;font-size:clamp(56px,6.2vw,84px)}
-@media (max-width:440px){.h-h1.h-wide{font-size:min(13vw,56px)}}
+@media (max-width:440px){.h-h1.h-wide{font-size:min(13vw,56px)}.h-nw-phone{white-space:nowrap}}
 .h-intro{margin:26px 0 0;font:400 clamp(18px,1.6vw,21px)/1.6 var(--font-body);color:#3B4656;max-width:44rem;text-wrap:pretty}
 .h-cta{margin-top:28px;display:inline-flex;text-decoration:none;background:#E0EE40;color:#14325A;font:700 17px/1 var(--font-display);padding:18px 28px;border-radius:999px}
 .h-row{margin-top:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
