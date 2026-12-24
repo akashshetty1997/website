@@ -2,7 +2,7 @@
 import Base from "../layouts/Base.astro";
 
 // Set to the date this version of the policy goes live (handoff §7). Update it whenever the policy changes.
-const PRIVACY_UPDATED = "November 13, 2026";
+const PRIVACY_UPDATED = "December 24, 2026";
 ---
 
 <Base
@@ -22,7 +22,6 @@ const PRIVACY_UPDATED = "November 13, 2026";
       <div class="p-short"><b>The short version</b><ul>
         <li>We use your information to run Krue for you and to make Krue better.</li>
         <li>We don’t sell your personal information.</li>
-        <li>We only share your health information with research or industry partners if you opt in.</li>
         <li>You can ask to see, change, or delete your information at any time.</li>
       </ul></div>
 
@@ -32,6 +31,7 @@ const PRIVACY_UPDATED = "November 13, 2026";
         <li><a href="#collect">What we collect</a></li>
         <li><a href="#use">How we use it</a></li>
         <li><a href="#ai">AI at Krue</a></li>
+        <li><a href="#google">Google user data</a></li>
         <li><a href="#share">How we share it</a></li>
         <li><a href="#deid">De-identified data and research</a></li>
         <li><a href="#cookies">Cookies</a></li>
@@ -44,7 +44,7 @@ const PRIVACY_UPDATED = "November 13, 2026";
 
       <h2 id="covers">Who this policy covers</h2>
       <p>This policy explains how Krue Health Corporation (“Krue,” “we,” “us”) collects, uses, and shares information when you visit krue.io, join our waitlist, sign up for Krue updates, use the Krue app, or contact us (together, our “Services”). It is also our Consumer Health Data Privacy Policy.</p>
-      <p>If you take part in a Krue beta or pilot, we may give you an added notice with more details. If that notice is different from this policy, the notice applies to the beta.</p>
+      <p>If you take part in a Krue beta or pilot, we may give you an added notice with more details. If that notice is different from this policy, the notice applies to the beta, except that the <a href="#google">Google user data</a> section below always applies.</p>
       <p>Krue is not a healthcare provider and does not give medical advice. In an emergency, call 911.</p>
 
       <h2 id="hipaa">Krue and HIPAA</h2>
@@ -57,7 +57,7 @@ const PRIVACY_UPDATED = "November 13, 2026";
         <li><b>Sign-up forms.</b> When you join the waitlist, we collect your email address and the page you signed up from. When you sign up for Krue updates, we also collect your name, and you can tell us your role (like investor, partner, or press) and your organization.</li>
         <li><b>Health information you add,</b> like your conditions, appointments, care team, notes, goals, and questions.</li>
         <li><b>Appointment recordings,</b> if you choose to record, and the transcripts, notes, and plans Krue makes from them. Recordings may include other people’s voices, like your doctor’s. You’re responsible for getting their permission.</li>
-        <li><b>Information from accounts you connect,</b> like Google sign-in or your calendar.</li>
+        <li><b>Information from accounts you connect,</b> like Google sign-in or Google Calendar. See <a href="#google">“Google user data”</a> below for what we read from Google.</li>
         <li><b>Basic technical information,</b> like when you sign in. On our website, if you accept cookies, how you use the site.</li>
       </ul>
 
@@ -65,34 +65,46 @@ const PRIVACY_UPDATED = "November 13, 2026";
       <ul>
         <li>To provide the Services, like helping you get ready for appointments, keeping track of what was said, and building your plan.</li>
         <li>To run your account and contact you about Krue, including waitlist news and the updates you sign up for. You can unsubscribe at any time.</li>
-        <li>To improve and develop the Services. We use your information to improve our AI only with your permission.</li>
+        <li>To improve and develop the Services. We use your information to improve our AI only with your permission. This does not include Google user data, which we never use to improve or train AI.</li>
         <li>To keep the Services safe and fix problems.</li>
         <li>To follow the law.</li>
         <li>For other purposes we tell you about, or that you agree to.</li>
       </ul>
 
       <h2 id="ai">AI at Krue</h2>
-      <p>Krue uses AI, including AI from other companies, to power features like transcripts, notes, and answers to your questions. Your information is sent to these services only to do that work. With your permission, we may use your information to improve Krue, including our AI. The AI companies we work with can’t use your information to train their own models.</p>
+      <p>Krue uses AI, including AI from other companies, to power features like transcripts, notes, and answers to your questions. Your information is sent to these services only to do that work. With your permission, we may use your information to improve Krue, including our AI. We do not do this with Google user data. The AI companies we work with can’t use your information to train their own models.</p>
+
+      <h2 id="google">Google user data</h2>
+      <p>If you connect Google Calendar, Krue receives information from Google. This section explains what we read, what we change, what we keep, and where it goes.</p>
+      <p><b>Signing in with Google.</b> When you sign in with Google, we save your Google account ID, email address, whether Google has verified that email, and your first and last name. We save your name only when you create your account. We do not save your profile picture.</p>
+      <p><b>What we read.</b> With your permission, Krue reads events from your primary Google calendar. For each event we read the title, location, start and end time, and the calendar’s time zone. We do not read descriptions or attendees, and we skip all-day and cancelled events. Connecting your calendar does not read any events. We read events when you open your appointment suggestions (from now through the next 60 days, up to 1,000 events), when we check an event linked to one of your appointments, and when you import an appointment.</p>
+      <p><b>What we change on your calendar.</b> Krue can add, move, or remove events on your primary Google calendar, but only after you approve each change in Krue. When you choose “Add to calendar,” we create a one-hour event with the appointment’s title and a link back to Krue. If you change an appointment’s time in Krue, we can offer to move the event. We only remove events that Krue created, and only when you tap Remove. We never delete your own events.</p>
+      <p><b>What we save.</b> We save your Google connection, including the email address of the Google account you connect, so we can keep working with your calendar. The access tokens are encrypted. When you import an appointment, we save it in your Krue account with its start time and time zone, a provider name, a specialty (our best guess from the title and location), and the event’s ID. The provider name comes from what you type when you import, or a doctor’s name we recognize in the event title. If we cannot find one, we save the event title in its place, up to 200 characters. We do not save the event’s location or end time. We also keep your choice for each suggested event (imported, dismissed, or added to your calendar) with the event’s ID. Events you do not import are not saved on our servers. Your suggestion list is held in your browser only while you use the app. The disks on our servers are encrypted.</p>
+      <p><b>What goes to AI.</b> If you use features like appointment prep, Ask Krue, or visit summaries, we send details of your imported appointments to a third-party AI service provider that works for us under contract. These details are the provider name (which may be an event title), specialty, and date and time, along with what you have added in Krue, such as notes, questions, and visit transcripts. We do not send events you have not imported to an AI service. The provider may use the data only to provide the service to Krue. It does not use the data to train AI models and does not share it with the developers of those models. It may keep data for a limited time for automated abuse detection.</p>
+      <p><b>No training or research use.</b> We never use Google user data, raw or derived, to develop, improve, or train generalized AI or machine-learning models, including ours and our providers’. We never include it in research datasets. The sections of this policy about improving our AI and about de-identified data and research do not apply to Google user data.</p>
+      <p><b>Limited Use.</b> Krue’s use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+      <p><b>Who can see it.</b> We do not sell Google user data or use it for advertising. Only authorized Krue staff can access our systems. Our admin tools show account details and usage, the date and specialty of recent appointments without a name attached, and feedback messages you send us. Event content is not written to our logs. We do not let people at Krue read your Google user data unless you ask us to, it is needed to investigate abuse or a security problem, or the law requires it.</p>
+      <p><b>Disconnecting and deleting.</b> To disconnect Google Calendar, go to Settings, then Connections, then Connected calendars, then Disconnect. Disconnecting asks Google to revoke Krue’s access, deletes our saved connection and your choice records, and stops us reading your calendar. It does not delete appointments you already imported, and it does not remove events from your Google calendar. To delete an imported appointment, open it and choose Delete visit from the menu. That does not delete the event in Google Calendar. To delete your account and everything in it, go to Settings, then Account, then Delete account. We then revoke Krue’s access to your Google calendar and delete your data from our systems. We do not keep automatic backups. When you delete your account, your data is removed from our live database right away. Copies we make during maintenance may keep it until those copies are removed. Deleting your account does not remove events Krue added to your Google calendar. You can delete those in Google Calendar. You can also remove Krue’s access at any time in your <a href="https://myaccount.google.com/permissions">Google Account permissions</a>.</p>
 
       <h2 id="share">How we share it</h2>
       <p><b>We don’t sell your personal information.</b> We share it only:</p>
       <ul>
-        <li>With service providers that help us run Krue, like hosting, storage, AI, email, and analytics.</li>
+        <li>With service providers that help us run Krue, like hosting, storage, AI, email, and analytics. Providers that handle Google user data may use it only to provide services to us.</li>
         <li>When you ask us to, or agree to it.</li>
         <li>When the law requires it, or to protect someone’s rights or safety.</li>
         <li>If Krue is part of a merger, sale, or similar event. This policy would still apply to your information.</li>
       </ul>
 
       <h2 id="deid">De-identified data and research</h2>
+      <p>This section does not apply to Google user data. We never use Google user data, raw or de-identified, to improve Krue or for research.</p>
       <p>Before we use your information to improve Krue or for research, we remove names and other direct identifiers. We may combine it with other users’ information, and use and share this de-identified information to run, study, and improve Krue, and for research. We don’t try to identify you from it, and we require anyone we share it with not to try either.</p>
-      <p>Krue may offer you the choice to share your health information with research or industry partners, like nonprofits or life-sciences companies. We only do this if you opt in. You can change your mind at any time.</p>
 
       <h2 id="cookies">Cookies</h2>
       <p>We use cookies and similar tools to keep the Services working and secure, and, if you accept them, to understand how people use our site. You can change your cookie choices at any time. Our site doesn’t respond to “Do Not Track” signals.</p>
 
       <h2 id="safe">How we protect and keep it</h2>
       <p>We use reasonable safeguards to protect your information. We store your information in the United States. Some service providers may process it elsewhere. No system is perfectly secure. If a breach affects your information, we’ll tell you as the law requires.</p>
-      <p>We keep information as long as we need it to provide the Services, or as the law requires. When you delete your account, we delete your information from our systems. Some copies may remain for a limited time, for example with service providers or in backups.</p>
+      <p>We keep information as long as we need it to provide the Services, or as the law requires. When you delete your account, we delete your information from our live database. Some copies may remain for a limited time, for example with service providers or in copies we make during maintenance. Disconnecting Google Calendar does not delete appointments you already imported. See <a href="#google">“Google user data”</a> above.</p>
 
       <h2 id="choices">Your choices and rights</h2>
       <p>Depending on where you live, you can ask us to:</p>
